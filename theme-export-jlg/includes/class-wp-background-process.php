@@ -13,11 +13,11 @@ if (!defined('ABSPATH')) {
  * @package Theme_Export_JLG
  */
 
-if (class_exists('WP_Background_Process')) {
+if (class_exists('TEJLG_Background_Process')) {
     return;
 }
 
-abstract class WP_Background_Process {
+abstract class TEJLG_Background_Process {
 
     /**
      * Action name used to identify the process.

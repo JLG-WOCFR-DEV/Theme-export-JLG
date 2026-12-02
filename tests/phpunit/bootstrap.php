@@ -583,8 +583,8 @@ if (!function_exists('nocache_headers')) {
     }
 }
 
-if (!class_exists('WP_Background_Process')) {
-    abstract class WP_Background_Process {
+if (!class_exists('TEJLG_Background_Process')) {
+    abstract class TEJLG_Background_Process {
         /** @var string */
         protected $action = '';
     }

@@ -5,7 +5,7 @@ if (!defined('ABSPATH')) {
 
 require_once __DIR__ . '/class-tejlg-zip-writer.php';
 
-class TEJLG_Export_Process extends WP_Background_Process {
+class TEJLG_Export_Process extends TEJLG_Background_Process {
 
     /**
      * Background process action name.
